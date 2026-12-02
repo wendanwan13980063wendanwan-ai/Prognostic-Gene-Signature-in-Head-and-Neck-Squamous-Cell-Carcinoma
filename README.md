@@ -11,9 +11,9 @@ The R scripts provided in this repository cover data acquisition and preprocessi
 
 ## Repository Structure
 
-The repository contains 13 R scripts covering the major analytical procedures of this study.
+The following scripts provide the core analytical procedures required to reproduce the prognostic model developed in this study:
 
-|   Script |   Description |
+| Script |   Description |
 | Code 1 | TCGA-HNSCC data acquisition, preprocessing, and construction of training and internal validation cohorts |
 | Code 2 | Expression analysis of RNA modification writer genes |
 | Code 3 | TCGA-HNSCC three-dimensional PCA and related analyses |
@@ -28,13 +28,12 @@ The repository contains 13 R scripts covering the major analytical procedures of
 | Code 12| External validation using the GSE41613 dataset |
 | Code 13| Immunotherapy-related analysis using the GSE91061 dataset |
 
-The descriptions above summarize the main purposes of the scripts. Please refer to the individual R files for detailed analytical procedures.
+These scripts represent the core procedures for prognostic model development and validation. 
 
 Data Availability
-
 All datasets used in this study were obtained from publicly available resources, including:
 
-The Cancer Genome Atlas (TCGA): TCGA-HNSC cohort.
+The Cancer Genome Atlas (TCGA): TCGA-HNSCC cohort.
 Gene Expression Omnibus (GEO): GSE42743, GSE41613, and GSE91061.
 IMvigor210 cohort: An immunotherapy-related cohort used for external evaluation.
 
